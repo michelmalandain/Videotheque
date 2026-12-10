@@ -4247,5 +4247,38 @@ window.CINEMALAND_CATALOGUE = [
         "character": "Margaret Vandenburg"
       }
     ]
+  },
+  {
+    "title": "Undercovers",
+    "kind": "Série",
+    "year": 2010,
+    "period": "2010",
+    "genre": "Action & Adventure, Drame",
+    "description": "Description à compléter.",
+    "poster": "affiches/undercovers.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Undercovers",
+    "summary": "Deux espions mari et femme, Steven et Samantha Bloom, reprennent du service après plusieurs années de repos. Mais, maintenant, ils travaillent ensemble...",
+    "directors": [
+      "J.J. Abrams",
+      "Josh Reims"
+    ],
+    "cast": [
+      {
+        "name": "Gugu Mbatha-Raw",
+        "character": "Samantha Bloom"
+      },
+      {
+        "name": "Boris Kodjoe",
+        "character": "Steven Bloom"
+      },
+      {
+        "name": "Ben Schwartz",
+        "character": "Bill Hoyt"
+      },
+      {
+        "name": "Gerald McRaney",
+        "character": "Carlton Shaw"
+      }
+    ]
   }
 ];
