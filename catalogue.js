@@ -2343,7 +2343,7 @@ window.CINEMALAND_CATALOGUE = [
     "kind": "Série",
     "year": 2026,
     "period": "2026",
-    "genre": "Science-Fiction & Fantastique",
+    "genre": "Science-Fiction & Fantastique, Drame",
     "description": "Description à compléter.",
     "poster": "affiches/blade-runner-2099.jpg",
     "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Blade%20Runner%202099",
@@ -4213,6 +4213,38 @@ window.CINEMALAND_CATALOGUE = [
       {
         "name": "Julia Garner",
         "character": "Ruth Langmore"
+      }
+    ]
+  },
+  {
+    "title": "Trinity",
+    "kind": "Série",
+    "year": 2026,
+    "period": "2026",
+    "genre": "War & Politics, Drame, Crime",
+    "description": "Description à compléter.",
+    "poster": "affiches/trinity.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Trinity",
+    "summary": "Une officière de marine héroïque entame une relation avec le charismatique ministre de la Défense, avant de découvrir qu'il pourrait être au cœur d’une dangereuse conspiration.",
+    "directors": [
+      "Jed Mercurio"
+    ],
+    "cast": [
+      {
+        "name": "Gugu Mbatha-Raw",
+        "character": "Commander Katherine Decker"
+      },
+      {
+        "name": "Richard Madden",
+        "character": "Secretary of Defense Webb Preston"
+      },
+      {
+        "name": "J. D. Pardo",
+        "character": "Tom Reyes"
+      },
+      {
+        "name": "Marcia Gay Harden",
+        "character": "Margaret Vandenburg"
       }
     ]
   }
