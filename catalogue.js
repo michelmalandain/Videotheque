@@ -4334,5 +4334,42 @@ window.CINEMALAND_CATALOGUE = [
       "GB",
       "US"
     ]
+  },
+  {
+    "title": "Bonekickers",
+    "kind": "Série",
+    "year": 2008,
+    "period": "2008",
+    "genre": "Drame",
+    "description": "Description à compléter.",
+    "poster": "affiches/bonekickers.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Bonekickers",
+    "summary": "Le professeur Gillian Magwilde et son équipe de spécialistes exhument des vestiges du passé afin d'élucider des mystères historiques. Certaines réponses peuvent parfois nous aider à mieux comprendre le présent et à éviter des dangers bien sombres…",
+    "directors": [
+      "Ashley Pharoah",
+      "Matthew Graham"
+    ],
+    "cast": [
+      {
+        "name": "Hugh Bonneville",
+        "character": "Gregory Parton"
+      },
+      {
+        "name": "Adrian Lester",
+        "character": "Ben Ergha"
+      },
+      {
+        "name": "Michael Maloney",
+        "character": "Daniel Mastiff"
+      },
+      {
+        "name": "Gugu Mbatha-Raw",
+        "character": "Viv Davis"
+      },
+      {
+        "name": "Julie Graham",
+        "character": "Gillian Magwilde"
+      }
+    ]
   }
 ];
