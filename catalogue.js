@@ -4177,6 +4177,9 @@ window.CINEMALAND_CATALOGUE = [
         "name": "Madison Hu",
         "character": "Constance Wang"
       }
+    ],
+    "production_countries": [
+      "US"
     ]
   },
   {
