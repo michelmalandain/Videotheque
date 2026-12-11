@@ -4371,5 +4371,42 @@ window.CINEMALAND_CATALOGUE = [
         "character": "Gillian Magwilde"
       }
     ]
+  },
+  {
+    "title": "La Disparue de la cabine 10",
+    "kind": "Film",
+    "year": 2025,
+    "period": "2025",
+    "genre": "Mystère, Thriller, Crime",
+    "description": "Description à compléter.",
+    "poster": "affiches/la-disparue-de-la-cabine-10.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=La%20Disparue%20de%20la%20cabine%2010",
+    "summary": "En reportage sur un yacht de luxe, une journaliste voit quelqu'un tomber à l'eau. Mais comme personne ne la croit, elle risque sa vie pour découvrir la vérité.",
+    "directors": [
+      "Simon Stone",
+      "Farhan Rana Rajpoot"
+    ],
+    "cast": [
+      {
+        "name": "Keira Knightley",
+        "character": "Laura 'Lo' Blacklock"
+      },
+      {
+        "name": "Guy Pearce",
+        "character": "Richard Bullmer"
+      },
+      {
+        "name": "David Ajala",
+        "character": "Ben Morgan"
+      },
+      {
+        "name": "Gitte Witt",
+        "character": "Carrie"
+      },
+      {
+        "name": "Art Malik",
+        "character": "Dr. Robert Mehta"
+      }
+    ]
   }
 ];
