@@ -4289,6 +4289,9 @@ window.CINEMALAND_CATALOGUE = [
         "name": "Gerald McRaney",
         "character": "Carlton Shaw"
       }
+    ],
+    "production_countries": [
+      "US"
     ]
   },
   {
