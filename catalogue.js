@@ -4280,5 +4280,41 @@ window.CINEMALAND_CATALOGUE = [
         "character": "Carlton Shaw"
       }
     ]
+  },
+  {
+    "title": "L'œil du mal",
+    "kind": "Film",
+    "year": 2008,
+    "period": "2008",
+    "genre": "Mystère, Thriller, Action",
+    "description": "Description à compléter.",
+    "poster": "affiches/l-il-du-mal.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=L'%C5%93il%20du%20mal",
+    "summary": "Jerry et Rachel ne se connaissent pas, mais un cauchemar leur a donné rendez-vous. Parce que quelqu'un l'a fait passer pour un terroriste et qu'il est désormais recherché par toutes les polices, Jerry n'a pas d'autre choix que d'obéir à la mystérieuse voix qui contrôle chacun de ses faits et gestes. Rachel est elle aussi obligée d'obéir, sinon ce sera son fils, Sam, qui le paiera de sa vie. S'ils veulent survivre au piège, ils vont devoir à la fois échapper à leurs poursuivants et percer le secret de ceux qui mènent ce jeu infernal...",
+    "directors": [
+      "D.J. Caruso"
+    ],
+    "cast": [
+      {
+        "name": "Shia LaBeouf",
+        "character": "Jerry Shaw"
+      },
+      {
+        "name": "Michelle Monaghan",
+        "character": "Rachel Holloman"
+      },
+      {
+        "name": "Rosario Dawson",
+        "character": "Zoe Perez"
+      },
+      {
+        "name": "Michael Chiklis",
+        "character": "Defense Secretary Callister"
+      },
+      {
+        "name": "Anthony Mackie",
+        "character": "William Bowman"
+      }
+    ]
   }
 ];
