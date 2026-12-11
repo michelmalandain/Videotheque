@@ -4217,6 +4217,9 @@ window.CINEMALAND_CATALOGUE = [
         "name": "Julia Garner",
         "character": "Ruth Langmore"
       }
+    ],
+    "production_countries": [
+      "US"
     ]
   },
   {
