@@ -3633,7 +3633,7 @@ window.CINEMALAND_CATALOGUE = [
     "kind": "Film",
     "year": 2026,
     "period": "2026",
-    "genre": "Action, Crime",
+    "genre": "Action, Crime, Thriller",
     "description": "Description à compléter.",
     "poster": "affiches/les-specialistes.jpg",
     "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Les%20Sp%C3%A9cialistes",
@@ -4406,6 +4406,43 @@ window.CINEMALAND_CATALOGUE = [
       {
         "name": "Art Malik",
         "character": "Dr. Robert Mehta"
+      }
+    ]
+  },
+  {
+    "title": "Westend Girl",
+    "kind": "Série",
+    "year": 2026,
+    "period": "2026",
+    "genre": "Drame, Crime",
+    "description": "Description à compléter.",
+    "poster": "affiches/westend-girl.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Westend%20Girl",
+    "summary": "Le monde de Ronja s’effondre lorsque ses parents sont arrêtés pour trafic de drogue. Jusqu’où ira-t-elle pour les faire libérer ? Inspirée d’une histoire vraie, la série “Westend Girl”  est un mélange décoiffant de thriller et de récit d’apprentissage.",
+    "directors": [
+      "Pola Beck",
+      "Richard Kropf"
+    ],
+    "cast": [
+      {
+        "name": "Helena Zengel",
+        "character": "Ronja Huck"
+      },
+      {
+        "name": "Lucas Gregorowicz",
+        "character": "Peter Huck"
+      },
+      {
+        "name": "Luise Heyer",
+        "character": "Maria Huck"
+      },
+      {
+        "name": "Frederic Balonier",
+        "character": "Louis"
+      },
+      {
+        "name": "Samirah Breuer",
+        "character": "Azra"
       }
     ]
   }
