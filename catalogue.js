@@ -4445,5 +4445,42 @@ window.CINEMALAND_CATALOGUE = [
         "character": "Azra"
       }
     ]
+  },
+  {
+    "title": "Nourrices",
+    "kind": "Série",
+    "year": 2026,
+    "period": "2026",
+    "genre": "Drame",
+    "description": "Description à compléter.",
+    "poster": "affiches/nourrices.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Nourrices",
+    "summary": "Paris, 1889. Pour offrir un avenir meilleur à son bébé, Rose quitte son Morvan natal et devient nourrice au service d’une grande famille bourgeoise. Mais derrière l’élégance des salons, elle découvre une ville aussi fascinante que dangereuse. Lorsqu’une collègue disparaît sans laisser de trace, Rose se retrouve entraînée malgré elle dans un monde de secrets et de menaces, où chaque pas peut la faire basculer. Pour survivre, elle s’allie à Odette, une sage-femme audacieuse prête à braver les interdits. Ensemble, dans une atmosphère de plus en plus oppressante, elles devront affronter les puissants de la capitale… avant que le piège ne se referme sur elles.",
+    "directors": [
+      "Alexandra Echkenazi",
+      "Vincent Robert"
+    ],
+    "cast": [
+      {
+        "name": "Lula Cotton-Frapier",
+        "character": "Rose"
+      },
+      {
+        "name": "Barbara Probst",
+        "character": "Odette"
+      },
+      {
+        "name": "Jonathan Zaccaï",
+        "character": "Thibaudet"
+      },
+      {
+        "name": "David Kammenos",
+        "character": "Duvernoy"
+      },
+      {
+        "name": "Cécile Rebboah",
+        "character": "Madeleine"
+      }
+    ]
   }
 ];
