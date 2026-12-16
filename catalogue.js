@@ -4490,6 +4490,10 @@ window.CINEMALAND_CATALOGUE = [
         "name": "Cécile Rebboah",
         "character": "Madeleine"
       }
+    ],
+    "production_countries": [
+      "BE",
+      "FR"
     ]
   }
 ];
