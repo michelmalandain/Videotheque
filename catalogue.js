@@ -4532,5 +4532,41 @@ window.CINEMALAND_CATALOGUE = [
         "character": "Agathe"
       }
     ]
+  },
+  {
+    "title": "Illusions perdues",
+    "kind": "Film",
+    "year": 2021,
+    "period": "2021",
+    "genre": "Drame, Romance, Histoire",
+    "description": "Description à compléter.",
+    "poster": "affiches/illusions-perdues.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Illusions%20perdues",
+    "summary": "Lucien est un jeune poète inconnu dans la France du XIXème siècle. Il a de grandes espérances et veut se forger un destin. Il quitte l'imprimerie familiale de sa province natale pour tenter sa chance à Paris, au bras de sa protectrice. Bientôt livré à lui-même dans la ville fabuleuse, le jeune homme va découvrir les coulisses d'un monde voué à la loi du profit et des faux-semblants. Une comédie humaine où tout s'achète et se vend, la littérature comme la presse, la politique comme les sentiments, les réputations comme les âmes. Il va aimer, il va souffrir, et survivre à ses illusions.",
+    "directors": [
+      "Xavier Giannoli"
+    ],
+    "cast": [
+      {
+        "name": "Benjamin Voisin",
+        "character": "Lucien de Rubempré"
+      },
+      {
+        "name": "Cécile de France",
+        "character": "Louise de Bargeton"
+      },
+      {
+        "name": "Vincent Lacoste",
+        "character": "Étienne Lousteau"
+      },
+      {
+        "name": "Xavier Dolan",
+        "character": "Nathan d'Anastazio"
+      },
+      {
+        "name": "Salomé Dewaels",
+        "character": "Coralie"
+      }
+    ]
   }
 ];
