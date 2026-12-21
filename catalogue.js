@@ -4570,6 +4570,10 @@ window.CINEMALAND_CATALOGUE = [
         "name": "Salomé Dewaels",
         "character": "Coralie"
       }
+    ],
+    "production_countries": [
+      "BE",
+      "FR"
     ]
   }
 ];
