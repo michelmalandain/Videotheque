@@ -4531,6 +4531,9 @@ window.CINEMALAND_CATALOGUE = [
         "name": "Alice Da Luz Gomes",
         "character": "Agathe"
       }
+    ],
+    "production_countries": [
+      "FR"
     ]
   },
   {
