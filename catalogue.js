@@ -4495,5 +4495,42 @@ window.CINEMALAND_CATALOGUE = [
       "BE",
       "FR"
     ]
+  },
+  {
+    "title": "Carême",
+    "kind": "Série",
+    "year": 2025,
+    "period": "2025",
+    "genre": "Drame, Mystère, War & Politics",
+    "description": "Description à compléter.",
+    "poster": "affiches/careme.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Car%C3%AAme",
+    "summary": "Assistez à l'ascension du premier chef célèbre, Antonin Carême, et à sa chute vers une vie d'espionnage. Sous Napoléon, dans une France où la manipulation est reine, ses dons pour la gastronomie et la séduction deviennent les armes parfaites dans une lutte pour le pouvoir.",
+    "directors": [
+      "Davide Serino",
+      "Ian Kelly"
+    ],
+    "cast": [
+      {
+        "name": "Benjamin Voisin",
+        "character": "Antonin Carême"
+      },
+      {
+        "name": "Jérémie Renier",
+        "character": "Charles-Maurice de Talleyrand-Périgord"
+      },
+      {
+        "name": "Lyna Khoudri",
+        "character": "Henriette Mahy de Chitenay"
+      },
+      {
+        "name": "Sigrid Bouaziz",
+        "character": "Catherine Grand"
+      },
+      {
+        "name": "Alice Da Luz Gomes",
+        "character": "Agathe"
+      }
+    ]
   }
 ];
