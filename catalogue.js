@@ -4575,5 +4575,42 @@ window.CINEMALAND_CATALOGUE = [
       "BE",
       "FR"
     ]
+  },
+  {
+    "title": "Bel ami",
+    "kind": "Film",
+    "year": 2012,
+    "period": "2012",
+    "genre": "Romance, Drame",
+    "description": "Description à compléter.",
+    "poster": "affiches/bel-ami.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Bel%20ami",
+    "summary": "A Paris, à la fin du XIXème siècle, Georges Duroy, jeune homme ambitieux, est déterminé à se hisser au sommet d’une société qui le fascine. Des mansardes miteuses aux salons les plus luxueux, usant de son charme et de son intelligence pour passer de la pauvreté à la richesse, il quitte les bras d’une prostituée pour ceux des femmes les plus influentes de la capitale. Dans un univers où la politique et les médias mènent une lutte d’influence acharnée, à une époque où le sexe est synonyme de pouvoir et la célébrité une obsession, Georges Duroy ne reculera devant rien pour réussir.",
+    "directors": [
+      "Nick Ormerod",
+      "Declan Donnellan"
+    ],
+    "cast": [
+      {
+        "name": "Robert Pattinson",
+        "character": "Georges Duroy"
+      },
+      {
+        "name": "Uma Thurman",
+        "character": "Madeleine Forestier"
+      },
+      {
+        "name": "Christina Ricci",
+        "character": "Clotilde de Marelle"
+      },
+      {
+        "name": "Kristin Scott Thomas",
+        "character": "Virginie Walters"
+      },
+      {
+        "name": "Colm Meaney",
+        "character": "Monsieur Rousset"
+      }
+    ]
   }
 ];
