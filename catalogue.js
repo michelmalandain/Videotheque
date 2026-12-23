@@ -4652,5 +4652,41 @@ window.CINEMALAND_CATALOGUE = [
         "character": "Count Victurnien d'Esgrignon"
       }
     ]
+  },
+  {
+    "title": "En secret",
+    "kind": "Film",
+    "year": 2014,
+    "period": "2014",
+    "genre": "Drame, Thriller, Crime, Romance",
+    "description": "Description à compléter.",
+    "poster": "affiches/en-secret.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=En%20secret",
+    "summary": "Thérèse et son amant Laurent tuent Camille, le mari de cette dernière. Après leur mariage, le jeune couple reçoit la visite du fantôme de Camille, qui va rapidement transformer leur amour naissant en une haine farouche.",
+    "directors": [
+      "Charlie Stratton"
+    ],
+    "cast": [
+      {
+        "name": "Elizabeth Olsen",
+        "character": "Thérèse Raquin"
+      },
+      {
+        "name": "Tom Felton",
+        "character": "Camille Raquin"
+      },
+      {
+        "name": "Jessica Lange",
+        "character": "Madame Raquin"
+      },
+      {
+        "name": "Matt Lucas",
+        "character": "Olivier"
+      },
+      {
+        "name": "Oscar Isaac",
+        "character": "Laurent LeClaire"
+      }
+    ]
   }
 ];
