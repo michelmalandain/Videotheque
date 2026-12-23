@@ -4616,5 +4616,41 @@ window.CINEMALAND_CATALOGUE = [
       "GB",
       "IT"
     ]
+  },
+  {
+    "title": "Les secrets de la princesse de Cadignan",
+    "kind": "Film",
+    "year": 2023,
+    "period": "2023",
+    "genre": "Histoire, Romance",
+    "description": "Description à compléter.",
+    "poster": "affiches/les-secrets-de-la-princesse-de-cadignan.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Les%20secrets%20de%20la%20princesse%20de%20Cadignan",
+    "summary": "C’est une princesse, une grande séductrice. « Don Juan femme », écrivait Balzac. Cette femme, qui a eu de nombreux amants, presque tous les personnages masculins de la « Comédie humaine », va enfin trouver l'amour. Le vrai. Le grand.",
+    "directors": [
+      "Arielle Dombasle"
+    ],
+    "cast": [
+      {
+        "name": "Arielle Dombasle",
+        "character": "Princess Diane of Cadignan"
+      },
+      {
+        "name": "Julie Depardieu",
+        "character": "Marquise d'Espard"
+      },
+      {
+        "name": "Cédric Kahn",
+        "character": "Daniel d'Arthez"
+      },
+      {
+        "name": "Stanislas Merhar",
+        "character": "Michel Chrestien"
+      },
+      {
+        "name": "Théo Cholbi",
+        "character": "Count Victurnien d'Esgrignon"
+      }
+    ]
   }
 ];
