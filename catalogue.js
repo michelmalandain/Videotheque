@@ -4688,5 +4688,41 @@ window.CINEMALAND_CATALOGUE = [
         "character": "Laurent LeClaire"
       }
     ]
+  },
+  {
+    "title": "Du venin dans les veines",
+    "kind": "Film",
+    "year": 1998,
+    "period": "1998",
+    "genre": "Drame, Thriller",
+    "description": "Description à compléter.",
+    "poster": "affiches/du-venin-dans-les-veines.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Du%20venin%20dans%20les%20veines",
+    "summary": "Aprés des mois de vie commune avec Jackson, Helen est ravie de découvrir la propriété ou il a grandi et de faire la connaissance de sa mère Martha. Privée de famille, elle trouve enfin la chaleur d'un foyer. Sa grossesse inopinée précipite les événements et elle épouse Jackson au grand bonheur de Martha. Ils décident de s'installer dans la propriété et de relancer l'élevage de chevaux qui fit jadis la prospérité de la famille. Pourtant, peu a peu, Helen voit le comportement de Jackson changer, et Martha éveille de plus en plus ses soupçons.",
+    "directors": [
+      "Jonathan Darby"
+    ],
+    "cast": [
+      {
+        "name": "Jessica Lange",
+        "character": "Martha Baring"
+      },
+      {
+        "name": "Gwyneth Paltrow",
+        "character": "Helen Baring"
+      },
+      {
+        "name": "Johnathon Schaech",
+        "character": "Jackson Baring"
+      },
+      {
+        "name": "Nina Foch",
+        "character": "Alice Baring"
+      },
+      {
+        "name": "Debi Mazar",
+        "character": "Lisa"
+      }
+    ]
   }
 ];
