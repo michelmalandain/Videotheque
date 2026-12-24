@@ -4724,5 +4724,41 @@ window.CINEMALAND_CATALOGUE = [
         "character": "Lisa"
       }
     ]
+  },
+  {
+    "title": "Killing Castro",
+    "kind": "Film",
+    "year": 2026,
+    "period": "2026",
+    "genre": "Drame, Histoire",
+    "description": "Description à compléter.",
+    "poster": "affiches/killing-castro.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Killing%20Castro",
+    "summary": "Basé sur des faits réels. En 1960. Peu après avoir remporté la révolution cubaine, Fidel Castro se rend à New York pour prononcer son premier discours devant les Nations unies. Castro rencontre Malcolm X qui l'invite à séjourner au célèbre Hotel Theresa à Harlem. Sous les yeux du monde entier, un agent du FBI, chargé à l'origine d'enquêter sur Malcolm X, devient soudain l'atout le plus précieux du FBI. Il est chargé d'empêcher Castro d'être éliminé par la CIA et la mafia italienne, par tous les moyens.",
+    "directors": [
+      "Eif Rivera"
+    ],
+    "cast": [
+      {
+        "name": "Diego Boneta",
+        "character": "Fidel Castro"
+      },
+      {
+        "name": "Xolo Maridueña",
+        "character": "Leonel"
+      },
+      {
+        "name": "KiKi Layne",
+        "character": "Ava Woods"
+      },
+      {
+        "name": "Al Pacino",
+        "character": "Robert Maheu"
+      },
+      {
+        "name": "Alexander Ludwig",
+        "character": "FBI Agent"
+      }
+    ]
   }
 ];
