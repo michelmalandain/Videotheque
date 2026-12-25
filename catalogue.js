@@ -4760,5 +4760,41 @@ window.CINEMALAND_CATALOGUE = [
         "character": "FBI Agent"
       }
     ]
+  },
+  {
+    "title": "Les Nouvelles Mésaventures de Cliff Booth",
+    "kind": "Film",
+    "year": 2026,
+    "period": "2026",
+    "genre": "Comédie, Drame, Crime",
+    "description": "Description à compléter.",
+    "poster": "affiches/les-nouvelles-mesaventures-de-cliff-booth.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Les%20Nouvelles%20M%C3%A9saventures%20de%20Cliff%20Booth",
+    "summary": "En tant que « fixer », Booth serait l'homme que les studios appelleraient quand quelque chose doit disparaître discrètement. Scandales, chantage, stars problématiques, même les corps. Il opère dans l'ombre, loyal, inébranlable et totalement imperturbable face à la saleté qui se cache sous la surface dorée d'Hollywood.",
+    "directors": [
+      "David Fincher"
+    ],
+    "cast": [
+      {
+        "name": "Brad Pitt",
+        "character": "Cliff Booth"
+      },
+      {
+        "name": "Elizabeth Debicki",
+        "character": "Karen Crosby"
+      },
+      {
+        "name": "Scott Caan",
+        "character": "Charlie Peters"
+      },
+      {
+        "name": "Yahya Abdul-Mateen II",
+        "character": "Hot Rod Harrison"
+      },
+      {
+        "name": "Carla Gugino",
+        "character": "Toni Becka"
+      }
+    ]
   }
 ];
