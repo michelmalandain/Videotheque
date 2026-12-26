@@ -4796,5 +4796,41 @@ window.CINEMALAND_CATALOGUE = [
         "character": "Toni Becka"
       }
     ]
+  },
+  {
+    "title": "Le Conte de deux cités",
+    "kind": "Série",
+    "year": 2026,
+    "period": "2026",
+    "genre": "Drame, Mystère",
+    "description": "Description à compléter.",
+    "poster": "affiches/le-conte-de-deux-cites.jpg",
+    "wiki": "https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Recherche?search=Le%20Conte%20de%20deux%20cit%C3%A9s",
+    "summary": "C'était la meilleure des époques… Trois jeunes gens se croisent dans les rues du Londres georgien, déclenchant un voyage épique au cœur de la France révolutionnaire. Un drame palpitant avec Kit Harington, adapté du célèbre roman de Dickens, conte d'amour et de vengeance.",
+    "directors": [
+      "Daniel West"
+    ],
+    "cast": [
+      {
+        "name": "François Civil",
+        "character": "Charles Darnay"
+      },
+      {
+        "name": "Mirren Mack",
+        "character": "Lucie Manette"
+      },
+      {
+        "name": "Kit Harington",
+        "character": "Sydney Carton"
+      },
+      {
+        "name": "Sharon Duncan-Brewster",
+        "character": "Hester Lorry"
+      },
+      {
+        "name": "Guillaume Gallienne",
+        "character": "Alexandre Manette"
+      }
+    ]
   }
 ];
